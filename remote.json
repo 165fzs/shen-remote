@@ -1,1 +1,10 @@
-{"url": "https://46c6f18bf022d7.app.lhr.life", "current": "https://46c6f18bf022d7.app.lhr.life", "mode": "lhr", "routes": ["https://46c6f18bf022d7.app.lhr.life", "https://zbmfz-101-126-47-141.free.pinggy.net"], "updatedAt": "2026-12-21 21:19:31", "v": 4}
+{
+  "url": "https://46c6f18bf022d7.app.lhr.life",
+  "current": "https://zbmfz-101-126-47-141.free.pinggy.net",
+  "mode": "pinggy",
+  "routes": [
+    "https://46c6f18bf022d7.app.lhr.life",
+    "https://zbmfz-101-126-47-141.free.pinggy.net"
+  ],
+  "updatedAt": "2026-12-21 21:19:42"
+}
