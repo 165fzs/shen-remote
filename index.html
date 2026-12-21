@@ -4,58 +4,72 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
-<title>云电脑远程控制</title>
+<title>云电脑 · 远程控制（一起玩）</title>
 <style>
  html,body{height:100%;margin:0}
- body{display:flex;align-items:center;justify-content:center;background:#101418;color:#e6edf3;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
- .card{width:min(92vw,420px);background:#171d24;border:1px solid #2a3440;border-radius:16px;padding:22px 20px;box-sizing:border-box}
- h1{font-size:20px;margin:0 0 12px}
- p{line-height:1.7;font-size:14px;color:#aebbc8;margin:8px 0}
- .tip{font-size:12.5px;color:#8291a1}
- button{margin-top:14px;width:100%;padding:12px;font-size:16px;border:0;border-radius:10px;background:#2f81f7;color:#fff}
- .step{font-size:13px;color:#c9d4df;margin:6px 0;line-height:1.65}
+ body{display:flex;align-items:center;justify-content:center;background:#0d1219;color:#e8f0fa;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+ .card{width:min(92vw,420px);background:linear-gradient(180deg,#172233 0%,#0f1724 100%);border:1px solid #2b3a4e;border-radius:18px;padding:22px 20px;box-sizing:border-box;box-shadow:0 16px 48px rgba(0,0,0,.5)}
+ h1{font-size:21px;margin:0 0 10px;color:#ffe7b7}
+ #msg{font-size:14px;line-height:1.7;color:#b8c8dc;margin:8px 0 12px}
+ .steps{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.8;color:#d3deec;margin-bottom:6px}
+ .steps b{color:#ffe2ad}
+ button{margin-top:12px;width:100%;padding:13px;font-size:16px;font-weight:700;border:0;border-radius:11px;background:#2f81f7;color:#fff}
+ .back{display:block;text-align:center;margin-top:14px;color:#8fb4e6;font-size:14px;text-decoration:none;padding:8px}
+ .tip{font-size:12px;color:#8292a8;line-height:1.7;margin:10px 0 0}
 </style>
 </head>
 <body>
 <div class="card">
-  <h1>云电脑 · 远程控制</h1>
+  <h1>🖥 云电脑远程控制</h1>
   <p id="msg">正在获取最新入口…</p>
-  <button id="go" onclick="load()">重新获取入口</button>
-  <div class="step">1. 若出现 Caution 英文提示页，点 Enter site<br>2. 浏览器弹登录框：用户名 shen，密码见聊天<br>3. 进入远程桌面后等待几秒加载</div>
-  <p class="tip">打不开就点上面按钮刷新最新入口。</p>
+  <div class="steps">
+    <div>1️⃣ 如果出现英文提示页 <b>Caution</b>：点页面最下面的 <b>Enter site</b> 按钮</div>
+    <div>2️⃣ 随后自动进入<b>中文远程桌面</b>（已带访问密钥，免密码）</div>
+    <div>3️⃣ 桌面里就能直接操作云电脑；返回键可退回一起玩</div>
+  </div>
+  <button id="go" onclick="load()">🔄 重新获取入口</button>
+  <a class="back" href="https://165fzs.github.io/shen-cinema/">← 返回一起玩网站</a>
+  <p class="tip">进不去时：点上面「重新获取入口」，或者回到一起玩网站重新点「远程控制」。</p>
 </div>
 <script>
-var target='';
-async function fetchJson(url, opt){
-  var r=await fetch(url, Object.assign({cache:'no-store'}, opt||{}));
-  if(!r.ok) throw new Error(r.status);
-  return await r.json();
+var loading = false;
+async function fetchJson(url, opt, ms){
+  opt = Object.assign({cache:'no-store'}, opt || {});
+  var ctl = new AbortController();
+  var timer = setTimeout(function(){ try{ ctl.abort(); }catch(e){} }, ms || 4000);
+  opt.signal = ctl.signal;
+  try{
+    var r = await fetch(url, opt);
+    if(!r.ok) throw new Error(r.status);
+    return await r.json();
+  } finally { clearTimeout(timer); }
 }
 async function load(){
-  var msg=document.getElementById('msg');
-  msg.textContent='正在获取最新入口…';
-  var ts=Date.now();
-  var raw='https://raw.githubusercontent.com/165fzs/shen-remote/main/remote.json?t='+ts;
-  var api='https://api.github.com/repos/165fzs/shen-remote/contents/remote.json?t='+ts;
-  var jsd='https://fastly.jsdelivr.net/gh/165fzs/shen-remote@main/remote.json?t='+ts;
-  var pg='remote.json?t='+ts;
-  var getters=[
-    async()=>{var j=await fetchJson(raw); return j.url;},
-    async()=>{var j=await fetchJson(api,{headers:{'Accept':'application/vnd.github.raw+json'}}); return j.url;},
-    async()=>{var j=await fetchJson(jsd); return j.url;},
-    async()=>{var j=await fetchJson(pg); return j.url;}
+  if(loading) return;
+  loading = true;
+  var msg = document.getElementById('msg');
+  msg.textContent = '正在获取最新入口…';
+  var ts = Date.now();
+  var apiHeaders = {'Accept':'application/vnd.github.raw+json'};
+  var getters = [
+    function(){ return fetchJson('remote.json?t=' + ts, {}, 4500); },
+    function(){ return fetchJson('https://fastly.jsdelivr.net/gh/165fzs/shen-remote@main/remote.json?t=' + ts, {}, 4500); },
+    function(){ return fetchJson('https://raw.githubusercontent.com/165fzs/shen-remote/main/remote.json?t=' + ts, {}, 4500); },
+    function(){ return fetchJson('https://api.github.com/repos/165fzs/shen-remote/contents/remote.json?t=' + ts, {headers: apiHeaders}, 4500); }
   ];
-  for(var i=0;i<getters.length;i++){
+  for(var i = 0; i < getters.length; i++){
     try{
-      var u=await getters[i]();
-      if(!u) continue;
-      target=u.replace(/\/$/,'')+'/vnc.html?autoconnect=true&resize=scale&reconnect=1&reconnect_delay=3000';
-      msg.textContent='入口已获取，正在跳转…';
+      var j = await getters[i]();
+      var u = String((j && j.url) || '').replace(/\/+$/, '');
+      if(!/^https:\/\//.test(u)) continue;
+      var target = u + (j.key ? ('/login?k=' + encodeURIComponent(j.key)) : '/login');
+      msg.textContent = '入口已获取，正在进入云电脑…';
       location.replace(target);
       return;
     }catch(e){}
   }
-  msg.textContent='获取入口失败，请检查网络后点按钮重试';
+  loading = false;
+  msg.textContent = '获取入口失败，请检查网络后点下面按钮重试';
 }
 load();
 </script>
