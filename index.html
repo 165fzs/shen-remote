@@ -50,23 +50,31 @@ async function load(){
   var msg = document.getElementById('msg');
   msg.textContent = '正在获取最新入口…';
   var ts = Date.now();
-  var apiHeaders = {'Accept':'application/vnd.github.raw+json'};
-  var getters = [
-    function(){ return fetchJson('remote.json?t=' + ts, {}, 4500); },
-    function(){ return fetchJson('https://fastly.jsdelivr.net/gh/165fzs/shen-remote@main/remote.json?t=' + ts, {}, 4500); },
-    function(){ return fetchJson('https://raw.githubusercontent.com/165fzs/shen-remote/main/remote.json?t=' + ts, {}, 4500); },
-    function(){ return fetchJson('https://api.github.com/repos/165fzs/shen-remote/contents/remote.json?t=' + ts, {headers: apiHeaders}, 4500); }
+  var sources = [
+    {url: 'remote.json?t=' + ts, headers: {}},
+    {url: 'https://fastly.jsdelivr.net/gh/165fzs/shen-remote@main/remote.json?t=' + ts, headers: {}},
+    {url: 'https://raw.githubusercontent.com/165fzs/shen-remote/main/remote.json?t=' + ts, headers: {}},
+    {url: 'https://api.github.com/repos/165fzs/shen-remote/contents/remote.json?t=' + ts, headers: {'Accept':'application/vnd.github.raw+json'}}
   ];
-  for(var i = 0; i < getters.length; i++){
+  var results = await Promise.all(sources.map(async function(src){
     try{
-      var j = await getters[i]();
-      var u = String((j && j.url) || '').replace(/\/+$/, '');
-      if(!/^https:\/\//.test(u)) continue;
-      var target = u + (j.key ? ('/login?k=' + encodeURIComponent(j.key)) : '/login');
-      msg.textContent = '入口已获取，正在进入云电脑…';
-      location.replace(target);
-      return;
+      var j = await fetchJson(src.url, {headers: src.headers || {}}, 4200);
+      if(j && /^https:\/\//.test(String(j.url || ''))) return j;
     }catch(e){}
+    return null;
+  }));
+  var best = null;
+  for(var i = 0; i < results.length; i++){
+    var j = results[i];
+    if(!j) continue;
+    if(!best || String(j.updatedAt || '') > String(best.updatedAt || '')) best = j;
+  }
+  if(best){
+    var u = String(best.url).replace(/\/+$/, '');
+    var target = u + (best.key ? ('/login?k=' + encodeURIComponent(best.key)) : '/login');
+    msg.textContent = '入口已获取，正在进入云电脑…';
+    location.replace(target);
+    return;
   }
   loading = false;
   msg.textContent = '获取入口失败，请检查网络后点下面按钮重试';
