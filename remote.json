@@ -1,1 +1,10 @@
-{"url": "https://af31bb6b329e8b.app.lhr.life", "current": "https://af31bb6b329e8b.app.lhr.life", "mode": "lhr", "routes": ["https://af31bb6b329e8b.app.lhr.life", "https://jykve-115-190-156-57.free.pinggy.net"], "updatedAt": "2026-12-22 06:09:31", "v": 4}
+{
+  "url": "https://af31bb6b329e8b.app.lhr.life",
+  "current": "https://jykve-115-190-156-57.free.pinggy.net",
+  "mode": "pinggy",
+  "routes": [
+    "https://af31bb6b329e8b.app.lhr.life",
+    "https://jykve-115-190-156-57.free.pinggy.net"
+  ],
+  "updatedAt": "2026-12-22 06:09:37"
+}
