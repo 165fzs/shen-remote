@@ -44,6 +44,19 @@ async function fetchJson(url, opt, ms){
     return await r.json();
   } finally { clearTimeout(timer); }
 }
+var attempt = 0;
+function probeUrl(u){
+  return new Promise(function(resolve){
+    var done = false;
+    var ctl = new AbortController();
+    var timer = setTimeout(function(){ if(!done){ done = true; try{ctl.abort();}catch(e){} resolve(false); } }, 3000);
+    fetch(u + '/login?probe=' + Date.now(), {mode:'no-cors', cache:'no-store', signal: ctl.signal}).then(function(){
+      if(!done){ done = true; clearTimeout(timer); resolve(true); }
+    }).catch(function(){
+      if(!done){ done = true; clearTimeout(timer); resolve(false); }
+    });
+  });
+}
 async function load(){
   if(loading) return;
   loading = true;
@@ -63,21 +76,34 @@ async function load(){
     }catch(e){}
     return null;
   }));
-  var best = null;
+  var seen = {}; var cand = [];
   for(var i = 0; i < results.length; i++){
     var j = results[i];
     if(!j) continue;
-    if(!best || String(j.updatedAt || '') > String(best.updatedAt || '')) best = j;
+    var u = String(j.url).replace(/\/+$/, '');
+    if(!seen[u]){
+      seen[u] = true;
+      cand.push({url: u, updatedAt: String(j.updatedAt || '')});
+    }
   }
-  if(best){
-    var u = String(best.url).replace(/\/+$/, '');
-    var target = u + '/login';
-    msg.textContent = '入口已获取，正在打开登录页…';
-    location.replace(target);
-    return;
+  cand.sort(function(a, b){ return a.updatedAt < b.updatedAt ? 1 : (a.updatedAt > b.updatedAt ? -1 : 0); });
+  for(var k = 0; k < cand.length; k++){
+    msg.textContent = '正在检测可用线路（' + (k + 1) + '/' + cand.length + '）…';
+    var ok = await probeUrl(cand[k].url);
+    if(ok){
+      msg.textContent = '已找到可用线路，正在打开登录页…';
+      location.replace(cand[k].url + '/login');
+      return;
+    }
   }
   loading = false;
-  msg.textContent = '获取入口失败，请检查网络后点下面按钮重试';
+  attempt++;
+  if(attempt <= 3){
+    msg.textContent = '线路正在切换，自动重试中（' + attempt + '/3）…';
+    setTimeout(function(){ load(); }, 1800);
+  } else {
+    msg.textContent = '入口暂时无法连接，请点下面按钮重试';
+  }
 }
 load();
 </script>
