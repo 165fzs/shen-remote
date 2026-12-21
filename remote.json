@@ -1,4 +1,10 @@
 {
-  "url": "https://kuwpi-101-126-81-32.free.pinggy.net",
-  "updatedAt": "2026-12-21 21:30:47"
+  "url": "https://c19f606b5af8f5.app.lhr.life",
+  "current": "https://tolns-101-126-83-102.free.pinggy.net",
+  "mode": "pinggy",
+  "routes": [
+    "https://c19f606b5af8f5.app.lhr.life",
+    "https://tolns-101-126-83-102.free.pinggy.net"
+  ],
+  "updatedAt": "2026-12-21 21:47:20"
 }
