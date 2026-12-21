@@ -21,11 +21,11 @@
 <body>
 <div class="card">
   <h1>🖥 云电脑远程控制</h1>
-  <p id="msg">正在获取最新入口…</p>
+  <p id="msg">正在获取最新入口地址…</p>
   <div class="steps">
     <div>1️⃣ 如果出现英文提示页 <b>Caution</b>：点页面最下面的 <b>Enter site</b> 按钮</div>
-    <div>2️⃣ 随后自动进入<b>中文远程桌面</b>（已带访问密钥，免密码）</div>
-    <div>3️⃣ 桌面里就能直接操作云电脑；返回键可退回一起玩</div>
+    <div>2️⃣ 随后进入<b>中文登录页</b>：填写账号 <b>shen</b> 和密码，点「登录并进入远程桌面」</div>
+    <div>3️⃣ 登录后进入<b>中文远程桌面</b>，就能直接操作云电脑；返回键可退回一起玩</div>
   </div>
   <button id="go" onclick="load()">🔄 重新获取入口</button>
   <a class="back" href="https://165fzs.github.io/shen-cinema/">← 返回一起玩网站</a>
@@ -48,7 +48,7 @@ async function load(){
   if(loading) return;
   loading = true;
   var msg = document.getElementById('msg');
-  msg.textContent = '正在获取最新入口…';
+  msg.textContent = '正在获取最新入口地址…';
   var ts = Date.now();
   var sources = [
     {url: 'remote.json?t=' + ts, headers: {}},
@@ -71,8 +71,8 @@ async function load(){
   }
   if(best){
     var u = String(best.url).replace(/\/+$/, '');
-    var target = u + (best.key ? ('/login?k=' + encodeURIComponent(best.key)) : '/login');
-    msg.textContent = '入口已获取，正在进入云电脑…';
+    var target = u + '/login';
+    msg.textContent = '入口已获取，正在打开登录页…';
     location.replace(target);
     return;
   }
