@@ -1,1 +1,10 @@
-{"url": "https://53871e469b78fd.app.lhr.life", "current": "https://53871e469b78fd.app.lhr.life", "mode": "lhr", "routes": ["https://53871e469b78fd.app.lhr.life", "https://hfkvm-101-126-31-190.free.pinggy.net"], "updatedAt": "2026-12-22 10:00:16", "v": 4}
+{
+  "url": "https://53871e469b78fd.app.lhr.life",
+  "current": "https://hfkvm-101-126-31-190.free.pinggy.net",
+  "mode": "pinggy",
+  "routes": [
+    "https://53871e469b78fd.app.lhr.life",
+    "https://hfkvm-101-126-31-190.free.pinggy.net"
+  ],
+  "updatedAt": "2026-12-22 10:00:24"
+}
