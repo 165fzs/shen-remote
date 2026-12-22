@@ -1,14 +1,11 @@
 {
-  "url": "https://34d8c0d22b4b36.app.lhr.life",
-  "current": "https://34d8c0d22b4b36.app.lhr.life",
-  "mode": "lhr",
+  "url": "https://vtxao-101-126-81-196.free.pinggy.net",
+  "current": "https://vtxao-101-126-81-196.free.pinggy.net",
+  "mode": "pinggy",
   "routes": [
-    "https://34d8c0d22b4b36.app.lhr.life",
-    "https://da3203ab4870bc.app.lhr.life",
-    "https://fkpfq-115-190-128-53.free.pinggy.net",
-    "https://kaxkl-115-190-63-37.free.pinggy.net",
-    "https://vtxao-101-126-81-196.free.pinggy.net"
+    "https://vtxao-101-126-81-196.free.pinggy.net",
+    "https://kaxkl-115-190-63-37.free.pinggy.net"
   ],
   "v": 5,
-  "updatedAt": "2026-12-22 10:00:04"
+  "updatedAt": "2026-12-22 10:00:24"
 }
