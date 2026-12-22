@@ -1,12 +1,11 @@
 {
-  "url": "https://fkpfq-115-190-128-53.free.pinggy.net",
-  "current": "https://fkpfq-115-190-128-53.free.pinggy.net",
+  "url": "https://vtxao-101-126-81-196.free.pinggy.net",
+  "current": "https://vtxao-101-126-81-196.free.pinggy.net",
   "mode": "pinggy",
   "routes": [
-    "https://fkpfq-115-190-128-53.free.pinggy.net",
-    "https://kaxkl-115-190-63-37.free.pinggy.net",
-    "https://vtxao-101-126-81-196.free.pinggy.net"
+    "https://vtxao-101-126-81-196.free.pinggy.net",
+    "https://kaxkl-115-190-63-37.free.pinggy.net"
   ],
   "v": 5,
-  "updatedAt": "2026-12-22 09:59:41"
+  "updatedAt": "2026-12-22 10:00:02"
 }
