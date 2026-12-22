@@ -1,13 +1,11 @@
 {
-  "url": "https://0c67a711c57941.app.lhr.life",
-  "current": "https://0c67a711c57941.app.lhr.life",
-  "mode": "lhr",
+  "url": "https://ugiiv-101-126-91-206.free.pinggy.net",
+  "current": "https://ugiiv-101-126-91-206.free.pinggy.net",
+  "mode": "pinggy",
   "routes": [
-    "https://0c67a711c57941.app.lhr.life",
-    "https://c9f3153597a767.app.lhr.life",
-    "https://kaxkl-115-190-63-37.free.pinggy.net",
-    "https://ugiiv-101-126-91-206.free.pinggy.net"
+    "https://ugiiv-101-126-91-206.free.pinggy.net",
+    "https://kaxkl-115-190-63-37.free.pinggy.net"
   ],
   "v": 5,
-  "updatedAt": "2026-12-22 09:35:45"
+  "updatedAt": "2026-12-22 09:35:53"
 }
