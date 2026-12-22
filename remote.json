@@ -1,1 +1,10 @@
-{"url": "https://09ae87d074fb6e.app.lhr.life", "current": "https://09ae87d074fb6e.app.lhr.life", "mode": "lhr", "routes": ["https://09ae87d074fb6e.app.lhr.life", "https://hpizn-101-126-45-29.free.pinggy.net"], "updatedAt": "2026-12-23 00:23:18", "v": 4}
+{
+  "url": "https://09ae87d074fb6e.app.lhr.life",
+  "current": "https://hpizn-101-126-45-29.free.pinggy.net",
+  "mode": "pinggy",
+  "routes": [
+    "https://09ae87d074fb6e.app.lhr.life",
+    "https://hpizn-101-126-45-29.free.pinggy.net"
+  ],
+  "updatedAt": "2026-12-23 00:23:23"
+}
