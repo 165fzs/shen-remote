@@ -1,11 +1,10 @@
 {
-  "url": "https://kqhsf-101-126-82-76.free.pinggy.net",
-  "current": "https://kqhsf-101-126-82-76.free.pinggy.net",
+  "url": "https://kqrzd-101-126-45-29.free.pinggy.net",
+  "current": "https://kqrzd-101-126-45-29.free.pinggy.net",
   "mode": "pinggy",
   "routes": [
-    "https://kqhsf-101-126-82-76.free.pinggy.net",
     "https://kqrzd-101-126-45-29.free.pinggy.net"
   ],
   "v": 5,
-  "updatedAt": "2026-12-22 11:47:28"
+  "updatedAt": "2026-12-22 11:48:30"
 }
