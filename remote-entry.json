@@ -1,10 +1,11 @@
 {
-  "url": "https://kqrzd-101-126-45-29.free.pinggy.net",
-  "current": "https://kqrzd-101-126-45-29.free.pinggy.net",
+  "url": "https://wdtkz-115-190-156-57.free.pinggy.net",
+  "current": "https://wdtkz-115-190-156-57.free.pinggy.net",
   "mode": "pinggy",
   "routes": [
+    "https://wdtkz-115-190-156-57.free.pinggy.net",
     "https://kqrzd-101-126-45-29.free.pinggy.net"
   ],
   "v": 5,
-  "updatedAt": "2026-12-22 11:42:27"
+  "updatedAt": "2026-12-22 11:42:46"
 }
