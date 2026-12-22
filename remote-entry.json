@@ -1,12 +1,13 @@
 {
-  "url": "https://fhgve-101-126-91-131.free.pinggy.net",
-  "current": "https://fhgve-101-126-91-131.free.pinggy.net",
-  "mode": "pinggy",
+  "url": "https://f3fe83f567588e.app.lhr.life",
+  "current": "https://f3fe83f567588e.app.lhr.life",
+  "mode": "lhr",
   "routes": [
+    "https://f3fe83f567588e.app.lhr.life",
     "https://fhgve-101-126-91-131.free.pinggy.net",
     "https://qxeik-115-190-114-174.free.pinggy.net",
     "https://vtxao-101-126-81-196.free.pinggy.net"
   ],
   "v": 5,
-  "updatedAt": "2026-12-22 10:33:54"
+  "updatedAt": "2026-12-22 10:34:12"
 }
