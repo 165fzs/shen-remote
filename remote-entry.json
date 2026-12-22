@@ -1,10 +1,12 @@
 {
-  "url": "https://qxeik-115-190-114-174.free.pinggy.net",
-  "current": "https://qxeik-115-190-114-174.free.pinggy.net",
-  "mode": "pinggy",
+  "url": "https://ed158e41dea842.app.lhr.life",
+  "current": "https://ed158e41dea842.app.lhr.life",
+  "mode": "lhr",
   "routes": [
+    "https://ed158e41dea842.app.lhr.life",
+    "https://nxiwh-101-126-81-70.free.pinggy.net",
     "https://qxeik-115-190-114-174.free.pinggy.net"
   ],
   "v": 5,
-  "updatedAt": "2026-12-22 10:51:49"
+  "updatedAt": "2026-12-22 10:52:02"
 }
