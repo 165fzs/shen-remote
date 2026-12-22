@@ -1,10 +1,11 @@
 {
-  "url": "https://tqwud-180-184-97-227.free.pinggy.net",
-  "current": "https://tqwud-180-184-97-227.free.pinggy.net",
+  "url": "https://kqthr-180-184-97-101.free.pinggy.net",
+  "current": "https://kqthr-180-184-97-101.free.pinggy.net",
   "mode": "pinggy",
   "routes": [
+    "https://kqthr-180-184-97-101.free.pinggy.net",
     "https://tqwud-180-184-97-227.free.pinggy.net"
   ],
   "v": 5,
-  "updatedAt": "2026-12-22 12:05:16"
+  "updatedAt": "2026-12-22 12:08:42"
 }
