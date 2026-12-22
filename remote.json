@@ -1,1 +1,10 @@
-{"url": "https://af4a92527d5bb4.app.lhr.life", "current": "https://af4a92527d5bb4.app.lhr.life", "mode": "lhr", "routes": ["https://af4a92527d5bb4.app.lhr.life", "https://hfkvm-101-126-31-190.free.pinggy.net"], "updatedAt": "2026-12-22 10:01:11", "v": 4}
+{
+  "url": "https://af4a92527d5bb4.app.lhr.life",
+  "current": "https://ajebo-101-126-82-76.free.pinggy.net",
+  "mode": "pinggy",
+  "routes": [
+    "https://af4a92527d5bb4.app.lhr.life",
+    "https://ajebo-101-126-82-76.free.pinggy.net"
+  ],
+  "updatedAt": "2026-12-22 10:01:19"
+}
