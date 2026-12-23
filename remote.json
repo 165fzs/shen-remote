@@ -1,1 +1,10 @@
-{"url": "https://3bef7cbdb7ebf3.app.lhr.life", "current": "https://3bef7cbdb7ebf3.app.lhr.life", "mode": "lhr", "routes": ["https://3bef7cbdb7ebf3.app.lhr.life", "https://bicwu-101-126-91-206.free.pinggy.net"], "updatedAt": "2026-12-23 17:26:12", "v": 4}
+{
+  "url": "https://3bef7cbdb7ebf3.app.lhr.life",
+  "current": "https://tails-115-190-156-127.free.pinggy.net",
+  "mode": "pinggy",
+  "routes": [
+    "https://3bef7cbdb7ebf3.app.lhr.life",
+    "https://tails-115-190-156-127.free.pinggy.net"
+  ],
+  "updatedAt": "2026-12-23 17:26:48"
+}
