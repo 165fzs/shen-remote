@@ -1,1 +1,10 @@
-{"url": "https://a0e7c3e995a21f.app.lhr.life", "current": "https://a0e7c3e995a21f.app.lhr.life", "mode": "lhr", "routes": ["https://a0e7c3e995a21f.app.lhr.life", "https://ukese-101-126-83-102.free.pinggy.net"], "updatedAt": "2026-12-23 14:26:37", "v": 4}
+{
+  "url": "https://a0e7c3e995a21f.app.lhr.life",
+  "current": "https://avemi-101-126-91-206.free.pinggy.net",
+  "mode": "pinggy",
+  "routes": [
+    "https://a0e7c3e995a21f.app.lhr.life",
+    "https://avemi-101-126-91-206.free.pinggy.net"
+  ],
+  "updatedAt": "2026-12-23 14:45:05"
+}
