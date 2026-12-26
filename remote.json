@@ -1,10 +1,1 @@
-{
-  "url": "https://e6ef6e43a7057b.app.lhr.life",
-  "current": "https://gnwoa-101-126-83-102.free.pinggy.net",
-  "mode": "pinggy",
-  "routes": [
-    "https://e6ef6e43a7057b.app.lhr.life",
-    "https://gnwoa-101-126-83-102.free.pinggy.net"
-  ],
-  "updatedAt": "2026-12-26 17:47:28"
-}
+{"url": "https://e6ef6e43a7057b.app.lhr.life", "current": "https://e6ef6e43a7057b.app.lhr.life", "mode": "lhr", "routes": ["https://e6ef6e43a7057b.app.lhr.life", "https://gnwoa-101-126-83-102.free.pinggy.net"], "updatedAt": "2026-12-26 17:47:28", "v": 4}
