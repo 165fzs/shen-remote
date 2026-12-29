@@ -1,10 +1,1 @@
-{
-  "url": "https://0be8e1b70353ad.app.lhr.life",
-  "current": "https://woass-101-126-83-128.free.pinggy.net",
-  "mode": "pinggy",
-  "routes": [
-    "https://0be8e1b70353ad.app.lhr.life",
-    "https://woass-101-126-83-128.free.pinggy.net"
-  ],
-  "updatedAt": "2026-12-29 19:49:33"
-}
+{"url": "https://0be8e1b70353ad.app.lhr.life", "current": "https://0be8e1b70353ad.app.lhr.life", "mode": "lhr", "routes": ["https://0be8e1b70353ad.app.lhr.life", "https://woass-101-126-83-128.free.pinggy.net"], "updatedAt": "2026-12-29 19:49:32", "v": 4}
