@@ -1,10 +1,1 @@
-{
-  "url": "https://3c7289f2be5b7a.app.lhr.life",
-  "current": "https://saktz-101-126-83-83.free.pinggy.net",
-  "mode": "pinggy",
-  "routes": [
-    "https://3c7289f2be5b7a.app.lhr.life",
-    "https://saktz-101-126-83-83.free.pinggy.net"
-  ],
-  "updatedAt": "2026-12-30 18:10:56"
-}
+{"url": "https://3c7289f2be5b7a.app.lhr.life", "current": "https://3c7289f2be5b7a.app.lhr.life", "mode": "lhr", "routes": ["https://3c7289f2be5b7a.app.lhr.life", "https://saktz-101-126-83-83.free.pinggy.net"], "updatedAt": "2026-12-30 18:10:55", "v": 4}
