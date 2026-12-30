@@ -1,10 +1,1 @@
-{
-  "url": "https://01d29f3093b71c.app.lhr.life",
-  "current": "https://rdtgo-101-126-83-237.free.pinggy.net",
-  "mode": "pinggy",
-  "routes": [
-    "https://01d29f3093b71c.app.lhr.life",
-    "https://rdtgo-101-126-83-237.free.pinggy.net"
-  ],
-  "updatedAt": "2026-12-30 12:50:51"
-}
+{"url": "https://01d29f3093b71c.app.lhr.life", "current": "https://01d29f3093b71c.app.lhr.life", "mode": "lhr", "routes": ["https://01d29f3093b71c.app.lhr.life", "https://rdtgo-101-126-83-237.free.pinggy.net"], "updatedAt": "2026-12-30 12:50:50", "v": 4}
